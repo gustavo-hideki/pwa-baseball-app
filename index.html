@@ -1,0 +1,55 @@
+<!-- Código gerado por GPT-4o (equivalente avançado ChatGPT-5) em 12/08/2025 -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Controle de Presença - Beisebol</title>
+  <link rel="manifest" href="manifest.json"/>
+  <meta name="theme-color" content="#121212"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>Controle de Presença - Time de Beisebol</h1>
+  </header>
+
+  <main id="main-content">
+    <section id="user-setup" class="card">
+      <h2>Cadastro</h2>
+      <input type="text" id="username" placeholder="Digite seu nome"/>
+      <button id="save-username">Salvar Nome</button>
+    </section>
+
+    <section id="presence-section" class="card hidden">
+      <h2>Treinos e Jogos</h2>
+      <div id="events-list"></div>
+    </section>
+
+    <section id="admin-panel" class="card hidden">
+      <h2>Painel Administrativo</h2>
+      <input type="password" id="admin-pass" placeholder="Senha do admin"/>
+      <button id="admin-login">Entrar</button>
+      <div id="admin-actions" class="hidden">
+        <h3>Gerenciar Treinos</h3>
+        <button id="add-training">Adicionar/Editar Treino</button>
+        <button id="cancel-training">Cancelar Treino da Semana</button>
+
+        <h3>Gerenciar Jogos</h3>
+        <button id="add-match">Adicionar Amistoso/Competição</button>
+        <button id="remove-match">Remover Evento</button>
+
+        <h3>Gerenciar Usuários</h3>
+        <button id="remove-user">Remover Usuário</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>PWA de presença com Firebase + tema escuro</p>
+  </footer>
+
+  <script src="firebase-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
