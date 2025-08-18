@@ -4,8 +4,8 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-  "build": "echo \"No build steps defined\" && exit 0"
-},
+    "build": "echo \"No build steps defined\" && exit 0"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/gustavo-hideki/pwa-baseball-app.git"
@@ -16,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/gustavo-hideki/pwa-baseball-app/issues"
   },
-  "homepage": "https://github.com/gustavo-hideki/pwa-baseball-app#readme"
+  "homepage": "https://github.com/gustavo-hideki/pwa-baseball-app#readme",
+  "dependencies": {
+    "firebase": "^12.1.0"
+  }
 }
